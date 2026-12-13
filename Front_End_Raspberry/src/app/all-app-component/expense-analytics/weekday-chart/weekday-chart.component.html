@@ -23,6 +23,7 @@
     <rect
       *ngFor="let b of bars; trackBy: trackByLabel"
       class="bar"
+      [class.top]="b.top"
       [attr.x]="b.x"
       [attr.y]="b.y"
       [attr.width]="b.width"

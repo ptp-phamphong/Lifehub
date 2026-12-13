@@ -100,7 +100,7 @@ IP nội bộ của thiết bị (WebRTC leak đã bị chặn từ lâu). Hai t
 
 ### `visitEvent` — dữ liệu thô, mỗi dòng là 1 pageview hoặc 1 sự kiện đăng nhập
 `EventType`: `1 = PageView`, `2 = LoginSuccess`, `3 = LoginFailed`
-`Area`: `1 = Portfolio`, `2 = AppLogin`
+`Area`: `1 = Portfolio`, `2 = AppLogin`, `3 = SnaQuiz`. SnaQuiz là app ôn thi ở `sna.ptp-phamphong.com` (repo riêng `sna-quiz`). App này gửi cùng beacon `Visit/Record` / `Visit/Leave` với `area: "SnaQuiz"`. Path có tiền tố `/sna`, mã bài làm được che thành `/sna/t/:ma`. Caddy chuyển `sna.…/api/Visit/*` về `:5000`. Biểu đồ lịch sử dài hạn vẫn chỉ đọc Portfolio.
 
 Cột chính: `VisitedAt`, `VisitorId`, `SessionId`, `IpAddress` (45 ký tự — đủ cho IPv6), `Path`,
 `Locale`, `PageTitle`, `Referrer`/`ReferrerDomain`, `UtmSource/Medium/Campaign`, `UserAgent`,

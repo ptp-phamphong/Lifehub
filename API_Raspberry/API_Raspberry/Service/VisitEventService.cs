@@ -129,6 +129,9 @@ namespace API_Raspberry.Service
             if (string.Equals(area, "AppLogin", StringComparison.OrdinalIgnoreCase))
                 return VisitArea.AppLogin;
 
+            if (string.Equals(area, "SnaQuiz", StringComparison.OrdinalIgnoreCase))
+                return VisitArea.SnaQuiz;
+
             return VisitArea.Portfolio;
         }
 

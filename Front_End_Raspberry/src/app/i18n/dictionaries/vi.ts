@@ -549,6 +549,7 @@ export const vi: Dictionary = {
     area: 'Khu vực',
     areaAll: 'Tất cả',
     areaLogin: 'Trang đăng nhập',
+    areaSnaQuiz: 'Ôn thi SNA',
     pathContains: 'Trang chứa chữ',
     pathPlaceholder: 'ví dụ: about',
     hideSelf: 'Ẩn traffic của tôi',

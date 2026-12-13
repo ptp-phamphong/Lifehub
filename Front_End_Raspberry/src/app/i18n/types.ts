@@ -721,6 +721,7 @@ export type Dictionary = {
     area: string;
     areaAll: string;
     areaLogin: string;
+    areaSnaQuiz: string;
     pathContains: string;
     pathPlaceholder: string;
     hideSelf: string;

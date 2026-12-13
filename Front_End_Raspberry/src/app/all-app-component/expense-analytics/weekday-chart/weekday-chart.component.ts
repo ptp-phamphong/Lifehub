@@ -10,13 +10,19 @@ interface Bar {
   centerX: number;
   label: string;
   tooltip: string;
+  /** Thứ chi nhiều nhất - cột duy nhất mang màu nhấn. */
+  top: boolean;
 }
 
 /**
  * Chi theo thứ trong tuần - cột, một chuỗi.
  *
- * Một chuỗi thì KHÔNG cần ô chú giải: chỉ có một màu, tiêu đề đã nói rõ đang vẽ
- * cái gì. Một ô chú giải một mục chỉ lặp lại tiêu đề và tốn chỗ.
+ * Một chuỗi thì KHÔNG cần ô chú giải: tiêu đề đã nói rõ đang vẽ cái gì. Một ô
+ * chú giải một mục chỉ lặp lại tiêu đề và tốn chỗ.
+ *
+ * Chỉ cột cao nhất mang màu nhấn, các cột còn lại màu trung tính: bảy cột cùng
+ * màu nhấn thì không cột nào nổi lên, mắt phải tự dò cột cao nhất. Hòa nhau thì
+ * mọi cột bằng max đều được nhấn.
  *
  * Thứ tự T2..CN do tầng transform xoay sẵn (getDay() trả 0 = Chủ nhật).
  */
@@ -81,6 +87,7 @@ export class WeekdayChartComponent implements OnChanges {
         height: Math.max(height, r.total > 0 ? 2 : 0),
         centerX: x + barWidth / 2,
         label: dow,
+        top: r.total > 0 && r.total === max,
         tooltip: this.fmt.t('analytics.tooltipWeekday', {
           dow,
           amount: this.fmt.full(r.total),

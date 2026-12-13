@@ -3,7 +3,7 @@ $radius-sm: 8px;
 
 .chart-card {
   margin: 0;
-  padding: 18px 20px;
+  padding: 20px;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: $radius;
@@ -17,7 +17,7 @@ $radius-sm: 8px;
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 8px 12px;
-  margin-bottom: 14px;
+  margin-bottom: 16px;
 }
 
 .chart-heading {
@@ -28,21 +28,22 @@ $radius-sm: 8px;
 .chart-title {
   margin: 0;
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--color-text);
 }
 
 .chart-sub {
-  margin: 3px 0 0;
+  margin: 4px 0 0;
   font-size: 0.78rem;
   color: var(--color-text-muted);
 }
 
+/* Ghi chu thuoc ve phan dau the: -8px keo no sat tieu de (khe 8),
+   cach bieu do 16. Phan biet bang mau muted, khong dung chu nghieng. */
 .chart-note {
-  margin: -6px 0 12px;
-  font-size: 0.76rem;
+  margin: -8px 0 16px;
+  font-size: 0.75rem;
   color: var(--color-text-muted);
-  font-style: italic;
 }
 
 .chart-empty {
@@ -64,7 +65,7 @@ $radius-sm: 8px;
 }
 
 .view-btn {
-  padding: 4px 10px;
+  padding: 4px 12px;
   font-size: 0.75rem;
   border: none;
   border-radius: 6px;
@@ -79,13 +80,13 @@ $radius-sm: 8px;
   &.active {
     background: var(--color-surface);
     color: var(--color-primary);
-    font-weight: 600;
+    font-weight: 500;
     box-shadow: var(--shadow-sm);
   }
 }
 
 @media (max-width: 480px) {
   .chart-card {
-    padding: 14px 12px;
+    padding: 16px;
   }
 }

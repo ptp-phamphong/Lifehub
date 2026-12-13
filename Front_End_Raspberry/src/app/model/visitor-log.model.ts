@@ -8,7 +8,8 @@ export enum VisitEventType {
 
 export enum VisitArea {
   Portfolio = 1,
-  AppLogin = 2
+  AppLogin = 2,
+  SnaQuiz = 3
 }
 
 export interface VisitEvent {

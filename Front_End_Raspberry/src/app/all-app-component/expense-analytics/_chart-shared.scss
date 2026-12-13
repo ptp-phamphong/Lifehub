@@ -35,7 +35,7 @@
 .value-label {
   fill: var(--color-text-sec);
   font-size: 10px;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 // ─── Chú giải ─────────────────────────────────────────────────────────
@@ -43,14 +43,14 @@
 .chart-legend {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 16px;
+  gap: 8px 16px;
   margin-top: 12px;
 }
 
 .legend-item {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   font-size: 0.78rem;
   color: var(--color-text-sec);   // chữ mang token chữ, chấm bên cạnh mới mang màu chuỗi
 }
@@ -82,7 +82,7 @@
 
   th,
   td {
-    padding: 7px 10px;
+    padding: 8px 12px;
     text-align: left;
     border-bottom: 1px solid var(--color-border);
     color: var(--color-text);
@@ -90,11 +90,9 @@
   }
 
   th {
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
+    font-size: 0.75rem;
     color: var(--color-text-muted);
-    font-weight: 600;
+    font-weight: 500;
   }
 
   // Cột số phải thẳng hàng dọc -> đây đúng là chỗ dùng tabular-nums.
@@ -109,6 +107,6 @@
 
   tfoot td {
     border-top: 1px solid var(--color-border);
-    font-weight: 700;
+    font-weight: 600;
   }
 }

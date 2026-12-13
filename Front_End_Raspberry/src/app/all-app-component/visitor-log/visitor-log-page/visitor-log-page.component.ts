@@ -34,7 +34,7 @@ export class VisitorLogPageComponent implements OnInit {
   ];
   selectedRange = 30;
 
-  // 1 = Portfolio, 2 = Trang login. null = cả hai.
+  // 1 = Portfolio, 2 = Trang login, 3 = app ôn thi sna. (path dạng /sna/...). null = tất cả.
   selectedArea: number | null = null;
 
   excludeSelf = true;

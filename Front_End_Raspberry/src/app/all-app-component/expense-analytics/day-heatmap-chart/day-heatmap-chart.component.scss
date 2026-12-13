@@ -19,8 +19,6 @@
 .heat-dow {
   text-align: center;
   font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
   color: var(--color-text-muted);
   padding-bottom: 2px;
 }
@@ -88,7 +86,7 @@
   display: flex;
   align-items: center;
   gap: 3px;
-  margin-top: 10px;
+  margin-top: 12px;
 }
 
 .scale-step {

@@ -4,11 +4,12 @@ $radius: 12px;
 .kpi-row {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
-  gap: 14px;
+  gap: 16px;
 }
 
+/* Cung padding voi .range-summary va .chart-card. */
 .kpi-card {
-  padding: 14px 16px;
+  padding: 20px;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: $radius;
@@ -16,17 +17,15 @@ $radius: 12px;
 
 .kpi-label {
   font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
   color: var(--color-text-muted);
 }
 
 /* So lon dung mot minh -> chu so ty le. tabular-nums chi danh cho cot so
    trong bang; o co chu lon no lam so trong roi rac. */
 .kpi-value {
-  margin-top: 6px;
+  margin-top: 8px;
   font-size: 1.45rem;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--color-text);
   line-height: 1.2;
 }
@@ -34,10 +33,10 @@ $radius: 12px;
 .kpi-delta {
   display: flex;
   align-items: baseline;
-  gap: 5px;
-  margin-top: 6px;
+  gap: 4px;
+  margin-top: 4px;
   font-size: 0.78rem;
-  font-weight: 600;
+  font-weight: 500;
 
   &.good { color: var(--color-success-text); }
   &.bad  { color: var(--color-danger); }
@@ -55,6 +54,10 @@ $radius: 12px;
 
 /* Man hinh hep: "20.200.000 VNĐ" o 1.45rem se xuong dong giua so tien. */
 @media (max-width: 480px) {
+  .kpi-card {
+    padding: 16px;
+  }
+
   .kpi-value {
     font-size: 1.2rem;
   }

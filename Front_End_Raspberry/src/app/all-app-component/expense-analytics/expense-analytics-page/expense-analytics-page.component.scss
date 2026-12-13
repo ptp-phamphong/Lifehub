@@ -21,7 +21,7 @@ $radius-sm: 8px;
 }
 
 .page-head {
-  margin-bottom: 18px;
+  margin-bottom: 20px;
 
   h2 {
     margin: 0;
@@ -43,8 +43,8 @@ $radius-sm: 8px;
   flex-wrap: wrap;
   align-items: flex-end;
   gap: 16px;
-  padding: 14px 16px;
-  margin-bottom: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
   background: var(--color-bg-alt);
   border: 1px solid var(--color-border);
   border-radius: $radius;
@@ -53,7 +53,7 @@ $radius-sm: 8px;
 .filter-group {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
   /* Cho phep co lai duoi kich thuoc noi dung, neu khong flex item se giu nguyen
      be rong tu nhien va day ca trang tran ngang o man hinh hep. */
   min-width: 0;
@@ -62,15 +62,14 @@ $radius-sm: 8px;
     flex: 1 1 240px;
   }
 
+  /* Sentence case, khong in hoa gian chu: nhan da viet dung hoa/thuong trong tu dien. */
   > label {
-    font-size: 0.72rem;
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
+    font-size: 0.75rem;
     color: var(--color-text-muted);
   }
 
   select {
-    padding: 7px 10px;
+    padding: 6px 12px;
     border-radius: $radius-sm;
     border: 1px solid var(--color-border);
     background: var(--color-input-bg);
@@ -86,10 +85,9 @@ $radius-sm: 8px;
   }
 }
 
+/* Goi y phu trong ngoac: cung mau muted voi nhan, khong dung chu nghieng. */
 .label-hint {
-  text-transform: none;
-  letter-spacing: 0;
-  font-style: italic;
+  font-weight: 400;
 }
 
 .range-buttons {
@@ -99,7 +97,7 @@ $radius-sm: 8px;
 }
 
 .range-btn {
-  padding: 7px 12px;
+  padding: 6px 12px;
   font-size: 0.82rem;
   border: 1px solid var(--color-border);
   border-radius: $radius-sm;
@@ -115,7 +113,7 @@ $radius-sm: 8px;
     background: var(--color-primary);
     border-color: var(--color-primary);
     color: var(--color-on-primary);
-    font-weight: 600;
+    font-weight: 500;
   }
 }
 
@@ -126,7 +124,7 @@ $radius-sm: 8px;
 }
 
 .btn-reload {
-  padding: 7px 14px;
+  padding: 6px 12px;
   font-size: 0.82rem;
   border: 1px solid var(--color-border);
   border-radius: $radius-sm;
@@ -154,7 +152,7 @@ $radius-sm: 8px;
 /* ─── Ghi chu trang thai ────────────────────────────────────────────── */
 
 .filter-note {
-  margin-bottom: 12px;
+  margin-bottom: 16px;
   padding: 8px 12px;
   font-size: 0.82rem;
   background: var(--color-summary-bg);
@@ -175,7 +173,7 @@ $radius-sm: 8px;
 
 /* Khoan khong co ngay: phai noi ra chu khong duoc am tham bo qua */
 .skipped-note {
-  margin-bottom: 12px;
+  margin-bottom: 16px;
   padding: 8px 12px;
   font-size: 0.82rem;
   background: var(--color-warning-bg);
@@ -226,22 +224,23 @@ $radius-sm: 8px;
   .filter-actions {
     flex-direction: row;
     align-items: center;
-    gap: 10px;
+    gap: 8px;
   }
 }
 
 .skipped-note {
   display: flex;
   align-items: center;
-  gap: 7px;
+  gap: 8px;
 
   .msym { font-size: 1.1rem; flex: none; }
 }
 
 /* ─── Tong quan khoang dang xem ─────────────────────────────────────── */
 
+/* Cung padding voi .kpi-card va .chart-card: the cung cot thi cung nhip. */
 .range-summary {
-  padding: 14px 16px;
+  padding: 20px;
   background: var(--color-bg-alt);
   border: 1px solid var(--color-border);
   border-radius: $radius;
@@ -251,13 +250,13 @@ $radius-sm: 8px;
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 4px 10px;
-  margin-bottom: 12px;
+  gap: 4px 8px;
+  margin-bottom: 16px;
 }
 
 .range-summary-title {
   font-size: 0.95rem;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--color-text);
 }
 
@@ -270,21 +269,20 @@ $radius-sm: 8px;
 .range-summary-stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
-  gap: 14px;
+  gap: 16px;
 }
 
 .range-stat-label {
   font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
   color: var(--color-text-muted);
 }
 
-/* So lon dung mot minh -> chu so ty le, giong .kpi-value. */
+/* So lon dung mot minh -> chu so ty le, giong .kpi-value.
+   Thu bac den tu co chu va mau, khong tu do dam -> 500. */
 .range-stat-value {
-  margin-top: 6px;
+  margin-top: 8px;
   font-size: 1.3rem;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--color-text);
   line-height: 1.2;
 }
@@ -296,6 +294,10 @@ $radius-sm: 8px;
 }
 
 @media (max-width: 480px) {
+  .range-summary {
+    padding: 16px;
+  }
+
   .range-stat-value {
     font-size: 1.15rem;
   }

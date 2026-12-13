@@ -11,11 +11,15 @@ namespace API_Raspberry.Model
         LoginFailed = 3
     }
 
-    /// <summary>Khu vực của site. Chỉ portfolio và trang login được track.</summary>
+    /// <summary>
+    /// Khu vực được track: portfolio, trang login, và app ôn thi sna.ptp-phamphong.com
+    /// (repo riêng sna-quiz, gửi path dạng "/sna/...").
+    /// </summary>
     public enum VisitArea
     {
         Portfolio = 1,
-        AppLogin = 2
+        AppLogin = 2,
+        SnaQuiz = 3
     }
 
     [Table("visitEvent")]

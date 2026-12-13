@@ -1,9 +1,14 @@
 @import '../chart-shared';
 
-/* Mot chuoi -> mot mau, khong chu giai. */
+/* Mot chuoi, khong chu giai. Cot thuong mau trung tinh, chi thu chi nhieu nhat
+   mang mau nhan (cung cap mau voi bieu do luy ke: thang nay nhan, thang truoc muted). */
 .bar {
-  fill: var(--color-series-1);
+  fill: var(--color-series-muted);
   transition: opacity 0.15s ease;
+
+  &.top {
+    fill: var(--color-series-1);
+  }
 
   &:hover {
     opacity: 0.8;

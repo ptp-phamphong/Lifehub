@@ -553,6 +553,7 @@ export const en: Dictionary = {
     area: 'Area',
     areaAll: 'All',
     areaLogin: 'Login page',
+    areaSnaQuiz: 'SNA exam practice',
     pathContains: 'Page contains',
     pathPlaceholder: 'e.g. about',
     hideSelf: 'Hide my own traffic',
